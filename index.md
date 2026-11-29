@@ -13,6 +13,14 @@ author_profile: true
   <tbody>
     <tr>
       <td>
+        <div><b><i>Snake RL Sandbox</i></b></div>
+        <a class="project-site" href="https://simplesnake.osoyalce.com/">
+          <img src="{{ '/images/simple-snake.png' | relative_url }}" alt="Simple Snake logo" loading="lazy">
+          <span>Simple Snake</span>
+        </a>
+        <div><a class="project-source" href="https://github.com/NadimGhaznavi/simple-snake">GitHub Repo</a></div>
+      </td>
+      <td>
         <div><b><i>Self-Hosted LLM Service</i></b></div>
         <a class="project-site" href="https://llamasrv.osoyalce.com/">
           <img src="{{ '/images/llamasrv.png' | relative_url }}" alt="LlamaSrv logo" loading="lazy">
@@ -44,6 +52,8 @@ author_profile: true
         </a>
         <div><a class="project-source" href="https://github.com/NadimGhaznavi/mycount">GitHub Repo</a></div>
       </td>
+    </tr>
+    <tr>
       <td>
         <div><b><i>Disk Replication</i></b></div>
         <a class="project-site" href="https://diskha.osoyalce.com">
@@ -52,8 +62,6 @@ author_profile: true
         </a>
         <div><a class="project-source" href="https://github.com/NadimGhaznavi/disk-ha">GitHub Repo</a></div>
       </td>
-    </tr>
-    <tr>
       <td>
         <div><b><i>Dynamic DNS</i></b></div>
         <a class="project-site" href="https://bmdynip.osoyalce.com">
@@ -86,6 +94,8 @@ author_profile: true
         </a>
         <div><a class="project-source" href="https://github.com/NadimGhaznavi/snake-web-code">GitHub Repo</a></div>
       </td>
+    </tr>
+    <tr>
       <td>
         <div><b><i>Local LLM Experiment</i></b></div>
         <a class="project-site" href="https://ax3l.osoyalce.com">
@@ -94,8 +104,6 @@ author_profile: true
         </a>
         <div><a class="project-source" href="https://github.com/NadimGhaznavi/ax3l">GitHub Repo</a></div>
       </td>
-    </tr>
-    <tr>
       <td>
         <div><b><i>Simulation Server</i></b></div>
         <a class="project-site" href="https://snakelabserver.osoyalce.com">
@@ -130,6 +138,8 @@ author_profile: true
         <div><a class="project-source" href="https://github.com/NadimGhaznavi/ai_snake_lab">GitHub Repo</a></div>
         <div><a class="project-source" href="https://pypi.org/project/ai_snake_lab/">PyPI Package</a></div>
       </td>
+    </tr>
+    <tr>
       <td>
         <div><b><i>Systemctl Wrapper</i></b></div>
         <a class="project-site" href="https://systemctl.osoyalce.com/">
@@ -139,8 +149,6 @@ author_profile: true
         <div><a class="project-source" href="https://github.com/NadimGhaznavi/systemctl">GitHub Repo</a></div>
         <div><a class="project-source" href="https://pypi.org/project/systemctl/">PyPI Package</a></div>
       </td>
-    </tr>
-    <tr>
       <td>
         <div><b><i>Delphi Example App</i></b></div>
         <a class="project-site" href="https://delphi.osoyalce.com/">
@@ -149,7 +157,6 @@ author_profile: true
         </a>
         <div><a class="project-source" href="https://github.com/NadimGhaznavi/systemctl">GitHub Repo</a></div>
       </td>
-      <td></td>
       <td></td>
       <td></td>
       <td></td>
